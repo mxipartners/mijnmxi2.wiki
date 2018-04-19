@@ -12,8 +12,8 @@ Stappen om applicatie te runnen:
 * Database vullen met volgende script (eerst de "[]"waarden vervangen met echte namen, initialen en emailadressen):
 ```SQL
 insert into users (name, shortName, email) values("[Naam1]", "[Initialen1]", "[Emailadres1]");
-insert into users (name, shortName, email) values("[Naam2]", "[Initialen2]", "[Emailadres2]);
-insert into users (name, shortName, email) values("[Naam3]", "[Initialen3]", "[Emailadres3]);
+insert into users (name, shortName, email) values("[Naam2]", "[Initialen2]", "[Emailadres2]");
+insert into users (name, shortName, email) values("[Naam3]", "[Initialen3]", "[Emailadres3]");
 insert into projects (name) values("First project");
 insert into projects (name) values("Second project");
 insert into projects (name) values("Third project");
