@@ -9,7 +9,7 @@ Stappen om applicatie te runnen:
 * Clone Git-repository.
 * Uitvoeren npm install in hoofdmap.
 * SQLite3 database aanmaken met sqlite3 .\server\db\work.db
-* Database vullen:
+* Database vullen met volgende script (eerst de "[]"waarden vervangen met echte namen, initialen en emailadressen):
 insert into users (name, shortName, email) values("[Naam1]", "[Initialen1]", "[Emailadres1]");
 insert into users (name, shortName, email) values("[Naam2]", "[Initialen2]", "[Emailadres2]);
 insert into users (name, shortName, email) values("[Naam3]", "[Initialen3]", "[Emailadres3]);
